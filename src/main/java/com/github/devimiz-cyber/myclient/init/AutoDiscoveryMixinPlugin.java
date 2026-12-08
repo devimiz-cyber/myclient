@@ -1,4 +1,4 @@
-package com.example.init;
+package com.github.devimiz-cyber.myclient.init;
 
 import org.spongepowered.asm.lib.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
